@@ -1,5 +1,7 @@
 # dev-harness-skills
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > **Personal mirror** of [andrescevp/development-harness](https://github.com/andrescevp/development-harness).
 > `main` tracks the upstream `main` plus the research-agent proposal merged from `develop` via [PR #1](https://github.com/yanhenrique-dev/development-harness/pull/1) (upstream: [issue #3](https://github.com/andrescevp/development-harness/issues/3) · [PR #4](https://github.com/andrescevp/development-harness/pull/4)).
 
@@ -212,3 +214,7 @@ Contributions are welcome. Please follow these workflow practices:
 ```sh
 pnpm qa:check:full
 ```
+
+## License
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc/blob/main/LICENSE) — see [LICENSE](LICENSE). This repository is a personal mirror of [andrescevp/development-harness](https://github.com/andrescevp/development-harness); upstream files remain the work of their original author.
